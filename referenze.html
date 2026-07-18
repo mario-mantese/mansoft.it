@@ -1,6 +1,6 @@
 ﻿<!DOCTYPE HTML>
 <!--
-	Strongly Typed by HTML5 UP
+	Based on Strongly Typed by HTML5 UP
 	html5up.net | @n33co
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
@@ -10,14 +10,58 @@
 		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
 		<meta name="description" content="Mansoft, azienda specializzata in consulenza informatica a sviluppo software basato sulle più recenti tecnologie Microsoft" />
 		<meta name="keywords" content="Mansoft, sviluppo software, consulenza informatica, SQLServer, SharePoint, treviso, Microsoft, Windows, .net" />
+		<meta name="application-name" content="Mansoft"/>
+		<meta name="msapplication-TileColor" content="#000000"/>
+		<meta name="msapplication-square70x70logo" content="tiny.png"/>
+		<meta name="msapplication-square150x150logo" content="square.png"/>
+		<meta name="msapplication-wide310x150logo" content="wide.png"/>
+		<meta name="msapplication-square310x310logo" content="large.png"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 
-        <!-- #include file="include/head.asp" -->
-
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		
+		<!-- Global site tag (gtag.js) - Google Analytics -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=UA-40263261-1"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'UA-40263261-1');
+		</script>
 	</head>
 	<body class="no-sidebar">
 
 		<!-- Header -->
-        <!-- #include file="include/header.asp" -->
+			<header id="header" class="alt">
+				<h1><a href="/">Mansoft</a></h1>
+				<nav>
+					<a href="#menu">Menu</a>
+				</nav>
+			</header>
+
+		<!-- Menu -->
+			<nav id="menu">
+				<div class="inner">
+					<h2>Menu</h2>
+					<ul class="links">
+						<li><a href="/">Home</a></li>
+						<li><a href="consulenza.html">Consulenza</a></li>
+						<li><a href="sviluppo.html">Sviluppo</a></li>
+						<!--li><a href="referenze.html">Referenze</a></li-->
+					</ul>
+					<a href="#" class="close">Close</a>
+				</div>
+			</nav>
+
+		<!-- Banner -->
+			<section id="banner">
+				<div class="inner">
+					<div class="logo"><span class="icon fa-lightbulb-o"></span></div>
+					<h2>Mansoft IT Consulting</h2>
+					<p>Consulenza informatica e sviluppo software</p>
+				</div>
+			</section>
 			
 		<!-- Main -->
 			<div id="main-wrapper">
@@ -81,7 +125,28 @@
 			</div>
 
 		<!-- Footer -->
-        <!-- #include file="include/footer.asp" -->
+                    <section id="footer">
+						<div class="inner">
+							<h2 class="major">Contattaci</h2>
+							<p>Siamo a disposizione per un parere su qualsisi vostra esigenza in ambito IT. Contattateci, e verremo volentieri a trovarvi 
+                                    senza nessun impegno. La nostra speranza &egrave; di poter affrontare e risolvere i vostri attuali problemi, con reciproca soddisfazione.</p>
+							<ul class="contact">
+								<li class="fa-home">
+									Mansoft<br />
+									Via Castelletto 57/B<br />
+									31010 Col San Martino (TV)
+								</li>
+								<li class="fa-phone" id="phonenum">111 555 0000</li>
+								<li class="fa-envelope" id="emailaddr">information@untitled.tld</li>
+								<!--<li class="fa-twitter"><a href="#">twitter.com/untitled-tld</a></li>
+								<li class="fa-facebook"><a href="#">facebook.com/untitled-tld</a></li>
+								<li class="fa-instagram"><a href="#">instagram.com/untitled-tld</a></li>-->
+							</ul>
+							<ul class="copyright">
+								<li>&copy; Mansoft. All rights reserved.</li><li>PIVA 03658520261</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</section>
 
 	</body>
 </html>
